@@ -1,0 +1,10 @@
+#Welcome to the snippet-hub wiki!
+
+## DEV DEPS:
+- Typescript
+- React
+- AWS
+- Yeomen
+
+## DEV DOCS
+[Syntax Highlight Guide](https://code.visualstudio.com/api/language-extensions/syntax-highlight-guide)
