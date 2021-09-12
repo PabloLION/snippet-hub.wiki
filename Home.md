@@ -12,5 +12,5 @@
 
 ## Wiki TODO
 - [ ] Code style guide
-- [ ] 
-- [ ] 
+- [ ] DEV abbr/term
+- [ ] philosophy
