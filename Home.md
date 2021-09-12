@@ -1,4 +1,4 @@
-#Welcome to the snippet-hub wiki!
+# Welcome to the SnippetHub wiki!
 
 ## DEV DEPS:
 - Typescript
