@@ -7,4 +7,5 @@
 - Yeomen
 
 ## DEV DOCS
-[Syntax Highlight Guide](https://code.visualstudio.com/api/language-extensions/syntax-highlight-guide)
+- [Syntax Highlight Guide](https://code.visualstudio.com/api/language-extensions/syntax-highlight-guide)
+- [Architecture==Ele Name Ref](https://code.visualstudio.com/api/references/extension-guidelines#architecture)
