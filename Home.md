@@ -2,6 +2,8 @@
 
 ## DEV DEPS:
 - Typescript
+- TextMate
+  - TextMate uses Oniguruma regular expression library by K. Kosako. [found GH repo](https://github.com/kkos/oniguruma)
 - React
 - AWS
 - Yeomen
