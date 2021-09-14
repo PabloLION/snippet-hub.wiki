@@ -13,12 +13,13 @@
 - [Architecture==Ele Name Ref](https://code.visualstudio.com/api/references/extension-guidelines#architecture)
 
 ## ABBR.
-| ABBR | Meaning                      |
-| :--- | :--------------------------- |
-| VSC  | Visual Studio Code           |
-| VSCE | Visual Studio Code Extension |
-|       ======== COMMON ========      |
-| ABBR | abbreviation                 |
+| ABBR | Meaning                         |
+| :--- | :------------------------------ |
+| VSC  | Visual Studio Code              |
+|      | ======== COMMONLY USED ======== |
+| VSCE | Visual Studio Code Extension    |
+| ABBR | abbreviation                    |
+
 
 
 ## Wiki TODO
