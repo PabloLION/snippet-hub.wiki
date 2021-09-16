@@ -17,6 +17,7 @@
 | ABBR  | Meaning                         |
 | :---- | :------------------------------ |
 | VSC   | Visual Studio Code              |
+| SSR   | Server Side Render              |
 |       | ======== COMMONLY USED ======== |
 | VSCE  | Visual Studio Code Extension    |
 | ABBR. | abbreviation                    |
