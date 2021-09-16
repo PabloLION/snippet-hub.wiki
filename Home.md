@@ -12,13 +12,21 @@
 - [Syntax Highlight Guide](https://code.visualstudio.com/api/language-extensions/syntax-highlight-guide)
 - [Architecture==Ele Name Ref](https://code.visualstudio.com/api/references/extension-guidelines#architecture)
 
-## ABBR.
+## Abbr & Term
+### ABBR.
 | ABBR  | Meaning                         |
 | :---- | :------------------------------ |
 | VSC   | Visual Studio Code              |
 |       | ======== COMMONLY USED ======== |
 | VSCE  | Visual Studio Code Extension    |
 | ABBR. | abbreviation                    |
+### Term
+- feat: feature
+- manifest: the manifest part in root `package.json`
+- preprefix: first char(s) in the snippet invoking "prefix"
+#### Rules
+(moving to wiki page)
+- When moving to `Done` Column, add prefix (automation?)
 
 
 
