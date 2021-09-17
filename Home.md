@@ -18,6 +18,7 @@
 | :---- | :------------------------------ |
 | VSC   | Visual Studio Code              |
 | SSR   | Server Side Render              |
+| auth  | Authentication / Authenticate   |
 |       | ======== COMMONLY USED ======== |
 | VSCE  | Visual Studio Code Extension    |
 | ABBR. | abbreviation                    |
