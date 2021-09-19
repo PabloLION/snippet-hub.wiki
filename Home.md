@@ -22,15 +22,20 @@
 |       | ======== COMMONLY USED ======== |
 | VSCE  | Visual Studio Code Extension    |
 | ABBR. | abbreviation                    |
-### Term
+
+### Term (optional)
 - feat: feature
 - manifest: the manifest part in root `package.json`
 - preprefix: first char(s) in the snippet invoking "prefix"
-#### Rules
+
+### Term (excusive)
+| Use   | Do not use      |
+| :---- | :-------------- |
+| login | log in; sign in |
+
+## Project Rules
 (moving to wiki page)
-- When moving to `Done` Column, add prefix (automation?)
-
-
+- When moving to `Done` Column, add prefix (automation with GitHub action?)
 
 ## Wiki TODO
 - [ ] Abbreviations wiki page
